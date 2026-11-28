@@ -1,0 +1,42 @@
+// the_connector_chat.odl : type library source for the_connector_chat.exe
+
+// This file will be processed by the MIDL compiler to produce the
+// type library (the_connector_chat.tlb).
+
+[ uuid(0D0ADA46-C5BA-11F1-BC35-080027DC5FD0), version(1.0) ]
+library TheConnectorChat
+{
+	importlib("stdole32.tlb");
+	importlib("stdole2.tlb");
+
+
+	//  Primary dispatch interface for CTheConnectorChatDoc
+	
+	[ uuid(0D0ADA47-C5BA-11F1-BC35-080027DC5FD0) ]
+	dispinterface ITheConnectorChat
+	{
+		properties:
+			// NOTE - ClassWizard will maintain property information here.
+			//    Use extreme caution when editing this section.
+			//{{AFX_ODL_PROP(CTheConnectorChatDoc)
+			//}}AFX_ODL_PROP
+			
+		methods:
+			// NOTE - ClassWizard will maintain method information here.
+			//    Use extreme caution when editing this section.
+			//{{AFX_ODL_METHOD(CTheConnectorChatDoc)
+			//}}AFX_ODL_METHOD
+
+	};
+
+	//  Class information for CTheConnectorChatDoc
+	
+	[ uuid(0D0ADA45-C5BA-11F1-BC35-080027DC5FD0) ]
+	coclass Document
+	{
+		[default] dispinterface ITheConnectorChat;
+	};
+
+	//{{AFX_APPEND_ODL}}
+	//}}AFX_APPEND_ODL}}
+};

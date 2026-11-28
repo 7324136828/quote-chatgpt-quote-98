@@ -1,0 +1,13 @@
+REGEDIT
+; This .REG file may be used by your SETUP program.
+;   If a SETUP program is not available, the entries below will be
+;   registered in your InitInstance automatically with a call to
+;   CWinApp::RegisterShellFileTypes and COleObjectFactory::UpdateRegistryAll.
+
+
+HKEY_CLASSES_ROOT\TheConnectorChat.Document = Chat Document
+HKEY_CLASSES_ROOT\TheConnectorChat.Document\CLSID = {0D0ADA45-C5BA-11F1-BC35-080027DC5FD0}
+
+HKEY_CLASSES_ROOT\CLSID\{0D0ADA45-C5BA-11F1-BC35-080027DC5FD0} = Chat Document
+HKEY_CLASSES_ROOT\CLSID\{0D0ADA45-C5BA-11F1-BC35-080027DC5FD0}\ProgId = TheConnectorChat.Document
+HKEY_CLASSES_ROOT\CLSID\{0D0ADA45-C5BA-11F1-BC35-080027DC5FD0}\LocalServer32 = THE_CONNECTOR_CHAT.EXE

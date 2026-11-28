@@ -1,0 +1,15 @@
+{
+  "name": "Connector demo",
+  "model_id": "connector-demo",
+  "description": "Local mock API connectivity test for the Windows 98 chat client",
+  "active": true,
+  "config": {
+    "sequences": [
+      {
+        "provider": "mock",
+        "model": "mock-assistant",
+        "retries": 0
+      }
+    ]
+  }
+}

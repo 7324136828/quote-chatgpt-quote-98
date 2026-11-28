@@ -1,0 +1,160 @@
+// Microsoft Visual C++ 6.0 resource script.
+#include "resource.h"
+#define APSTUDIO_READONLY_SYMBOLS
+#include "afxres.h"
+#undef APSTUDIO_READONLY_SYMBOLS
+
+#ifdef APSTUDIO_INVOKED
+1 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "resource.h\0"
+END
+2 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+3 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "#include ""res\\the_connector_chat.rc2""\r\n"
+    "#include ""afxres.rc""\r\n"
+    "\0"
+END
+#endif
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(1252)
+IDR_MAINFRAME ICON DISCARDABLE "res\\the_connector_chat.ico"
+IDR_CHATTYPE ICON DISCARDABLE "res\\the_connector_chatDoc.ico"
+
+IDR_MAINFRAME MENU PRELOAD DISCARDABLE
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New chat window\tCtrl+N", ID_FILE_NEW
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit", ID_APP_EXIT
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Status bar", ID_VIEW_STATUS_BAR
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About the_connector_chat...", ID_APP_ABOUT
+    END
+END
+
+IDR_CHATTYPE MENU PRELOAD DISCARDABLE
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New chat window\tCtrl+N", ID_FILE_NEW
+        MENUITEM "&Close chat window", ID_FILE_CLOSE
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit", ID_APP_EXIT
+    END
+    POPUP "&Chat"
+    BEGIN
+        MENUITEM "&Send message\tCtrl+Enter", ID_CHAT_SEND
+        MENUITEM "&New chat", ID_CHAT_NEW
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Status bar", ID_VIEW_STATUS_BAR
+    END
+    POPUP "&Window"
+    BEGIN
+        MENUITEM "&Cascade", ID_WINDOW_CASCADE
+        MENUITEM "&Tile", ID_WINDOW_TILE_HORZ
+        MENUITEM "&Arrange icons", ID_WINDOW_ARRANGE
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About the_connector_chat...", ID_APP_ABOUT
+    END
+END
+
+IDR_MAINFRAME ACCELERATORS PRELOAD MOVEABLE PURE
+BEGIN
+    "N", ID_FILE_NEW, VIRTKEY, CONTROL
+END
+
+IDD_ABOUTBOX DIALOG DISCARDABLE 0, 0, 270, 78
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About the_connector_chat"
+FONT 8, "MS Sans Serif"
+BEGIN
+    ICON IDR_MAINFRAME, IDC_STATIC, 10, 12, 20, 20
+    LTEXT "the_connector_chat 1.0", IDC_STATIC, 40, 10, 165, 10, SS_NOPREFIX
+    LTEXT "Plain-text chat through The Connector.", IDC_STATIC, 40, 26, 215, 10
+    LTEXT "Visual C++ 6.0 / Windows 98", IDC_STATIC, 40, 41, 165, 10
+    DEFPUSHBUTTON "OK", IDOK, 212, 59, 50, 14
+END
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "the_connector_chat MFC Application\0"
+            VALUE "FileVersion", "1, 0, 0, 1\0"
+            VALUE "InternalName", "the_connector_chat\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026\0"
+            VALUE "OriginalFilename", "the_connector_chat.EXE\0"
+            VALUE "ProductName", "the_connector_chat\0"
+            VALUE "ProductVersion", "1, 0, 0, 1\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+STRINGTABLE DISCARDABLE
+BEGIN
+    IDP_OLE_INIT_FAILED "OLE initialization failed. Check the installed Windows libraries."
+    IDP_SOCKETS_INIT_FAILED "Windows sockets initialization failed."
+    IDR_MAINFRAME "the_connector_chat"
+    IDR_CHATTYPE "\nChat\nChat\n\n\nTheConnectorChat.Document\nChat Document"
+    AFX_IDS_APP_TITLE "the_connector_chat"
+    AFX_IDS_IDLEMESSAGE "Ready"
+    ID_FILE_NEW "Open a new chat window\nNew chat window"
+    ID_FILE_CLOSE "Close this chat window\nClose"
+    ID_CHAT_SEND "Send the current message to The Connector\nSend"
+    ID_CHAT_NEW "Clear this conversation and start a new chat\nNew chat"
+    ID_APP_EXIT "Close the application\nExit"
+    ID_APP_ABOUT "Show application information\nAbout"
+    ID_VIEW_STATUS_BAR "Show or hide the status bar\nStatus bar"
+    ID_INDICATOR_CAPS "CAP"
+    ID_INDICATOR_NUM "NUM"
+    ID_INDICATOR_SCRL "SCRL"
+END
+#endif
+
+#ifndef APSTUDIO_INVOKED
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+#include "res\\the_connector_chat.rc2"
+#include "afxres.rc"
+#endif
